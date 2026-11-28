@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # serp-dominant-type
 
@@ -14,6 +14,8 @@
 - [Usage](#usage)
 - [FAQ](#faq)
 - [Limitations](#limitations)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -59,6 +61,22 @@ When most of the top 10 is one type of page, a page of another type has little c
 ## Limitations
 
 The classification is a heuristic over URL and title: a service page inside a `/blog/` path is read as a post. The lists of directories and Brazilian cities are not exhaustive. Reading the pages is the only reliable check, so confirm by hand before deciding anything.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [O que é intenção de busca?](https://lucasferrazseo.com/glossario/intencao-de-busca/) (glossary entry, Lucas Ferraz SEO): the five types of search intent, how it differs from a keyword and which page answers each search.
+- [O que é SERP?](https://lucasferrazseo.com/glossario/serp/) (glossary entry, Lucas Ferraz SEO): the elements of the Google results page and what changed with AI Overviews and AI Mode.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [serp-overlap](https://github.com/LucasFerrazSEO/serp-overlap): CLI that compares the top 10 of two or more searches to tell whether one page can serve them.
+- [gsc-cannibalization-finder](https://github.com/LucasFerrazSEO/gsc-cannibalization-finder): Finds Google Search Console queries split across two or more URLs of a site.
+- [keyword-density-report](https://github.com/LucasFerrazSEO/keyword-density-report): CLI for keyword density and top n-grams, tuned for Brazilian Portuguese.
+- [snippet-pixel-measure](https://github.com/LucasFerrazSEO/snippet-pixel-measure): CLI that estimates title and meta description width in pixels.
 
 ## Contributing
 

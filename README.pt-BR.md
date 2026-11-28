@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # serp-dominant-type
 
@@ -14,6 +14,8 @@
 - [Uso](#uso)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -52,6 +54,22 @@ Quando a maior parte do top 10 é de um tipo de página, uma página de outro ti
 ## Limitações
 
 A classificação é uma heurística sobre URL e título: uma página de serviço dentro de um caminho `/blog/` é lida como post. As listas de diretórios e de cidades brasileiras não são exaustivas. Ler as páginas é a única conferência confiável, então confirme à mão antes de decidir qualquer coisa.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [O que é intenção de busca?](https://lucasferrazseo.com/glossario/intencao-de-busca/) (verbete do glossário da Lucas Ferraz SEO): os 5 tipos de intenção de busca, a diferença para palavra-chave e qual página responde cada pesquisa.
+- [O que é SERP?](https://lucasferrazseo.com/glossario/serp/) (verbete do glossário da Lucas Ferraz SEO): os elementos da página de resultados do Google e o que mudou com AI Overviews e AI Mode.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [serp-overlap](https://github.com/LucasFerrazSEO/serp-overlap): CLI que compara o top 10 de duas ou mais buscas para dizer se uma página atende todas.
+- [gsc-cannibalization-finder](https://github.com/LucasFerrazSEO/gsc-cannibalization-finder): Encontra consultas do Google Search Console divididas entre duas ou mais URLs do site.
+- [keyword-density-report](https://github.com/LucasFerrazSEO/keyword-density-report): CLI de densidade de palavra-chave e n-gramas mais frequentes, ajustada para o português do Brasil.
+- [snippet-pixel-measure](https://github.com/LucasFerrazSEO/snippet-pixel-measure): CLI que estima a largura do title e da meta description em pixels.
 
 ## Como contribuir
 
