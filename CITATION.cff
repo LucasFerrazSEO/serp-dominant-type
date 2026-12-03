@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "serp-dominant-type"
+abstract: "SERP intent classifier: proposes the dominant page type (service, post, guide, list, tool, local page) in the organic top 10 of a search, for manual review. Python CLI, MIT, by Lucas Ferraz."
+version: 1.0.0
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/serp-dominant-type"
+url: "https://lucasferrazseo.com/glossario/intencao-de-busca/"
+keywords:
+  - cli
+  - keyword-research
+  - open-source
+  - python
+  - search-intent
+  - seo
+  - serp
+  - serp-analysis
