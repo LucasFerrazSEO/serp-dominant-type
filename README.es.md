@@ -8,8 +8,29 @@
 
 Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Herramienta de línea de comandos que propone el tipo de página dominante en el top 10 orgánico de una búsqueda |
+| Para quién es | Profesionales de SEO que deciden qué tipo de página crear para una búsqueda |
+| Problema que resuelve | Cuando la mayor parte del top 10 es de un tipo de página, una página de otro tipo tiene pocas posibilidades en esa búsqueda |
+| Qué verifica | Tipo de cada resultado por URL y título (servicio, post, guía larga, glosario, lista o comparativa, herramienta, directorio o marketplace, página local), franja de consenso |
+| Entrada | Archivos JSON en el formato de Serper |
+| Salida | Informe en la terminal por búsqueda, código de salida 2 cuando un archivo no se puede leer |
+| Requisitos | Python 3.9+, solo biblioteca estándar |
+| Dónde se ejecuta | Localmente, sobre archivos JSON ya guardados |
+| Idioma del informe | Portugués de Brasil |
+| Superficies relacionadas | Resultados orgánicos de Google |
+| Limitaciones | Heurística sobre URL y título (una página de servicio dentro de `/blog/` se lee como post), así que confírmalo a mano |
+| Licencia | MIT |
+| Versión | v1.0.0 |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Qué verifica](#qué-verifica)
 - [Requisitos](#requisitos)
 - [Instalación](#instalación)

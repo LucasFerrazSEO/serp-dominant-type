@@ -8,8 +8,29 @@
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line tool that proposes the dominant page type in the organic top 10 of a search |
+| Who it is for | SEO professionals deciding which type of page to create for a search |
+| Problem it solves | When most of the top 10 is one type of page, a page of another type has little chance for that search |
+| What it checks | Type of each result by URL and title (service, post, long guide, glossary, list or comparison, tool, directory or marketplace, local page), consensus band |
+| Input | JSON files in the Serper format |
+| Output | Terminal report per search, exit code 2 when a file cannot be read |
+| Requirements | Python 3.9+, standard library only |
+| Runs on | Locally, over JSON files already saved |
+| Report language | Brazilian Portuguese |
+| Related surfaces | Google organic results |
+| Limitations | Heuristic over URL and title (a service page under `/blog/` is read as a post), so confirm by hand |
+| License | MIT |
+| Version | v1.0.0 |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [What it checks](#what-it-checks)
 - [Requirements](#requirements)
 - [Installation](#installation)
