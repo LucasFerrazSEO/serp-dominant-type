@@ -6,6 +6,8 @@
 
 `serp-dominant-type` is a free, open source command-line tool that proposes the dominant page type in the organic top 10 of a search: service, post, long guide, glossary, list or comparison, tool, directory or marketplace, local page. It reads JSON files in the Serper format and prints the report in Brazilian Portuguese. The result is a proposal to be checked by hand.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ## Contents
 
 - [What it checks](#what-it-checks)
