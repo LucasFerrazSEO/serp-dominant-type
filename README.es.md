@@ -6,7 +6,7 @@
 
 `serp-dominant-type` es una herramienta de línea de comandos gratuita y de código abierto que propone el tipo de página dominante en el top 10 orgánico de una búsqueda: servicio, post, guía larga, glosario, lista o comparativa, herramienta, directorio o marketplace, página local. Lee archivos JSON en el formato de Serper e imprime el informe en portugués de Brasil. El resultado es una propuesta que debe revisarse a mano.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 ## De un vistazo
 
@@ -25,7 +25,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Limitaciones | Heurística sobre URL y título (una página de servicio dentro de `/blog/` se lee como post), así que confírmalo a mano |
 | Licencia | MIT |
 | Versión | v1.0.0 |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido
@@ -87,10 +87,9 @@ La clasificación es una heurística sobre la URL y el título: una página de s
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
 - [O que é intenção de busca?](https://lucasferrazseo.com/glossario/intencao-de-busca/) (entrada del glosario de Lucas Ferraz SEO): los 5 tipos de intención de búsqueda, la diferencia con la palabra clave y qué página responde cada búsqueda.
-- [O que é SERP?](https://lucasferrazseo.com/glossario/serp/) (entrada del glosario de Lucas Ferraz SEO): los elementos de la página de resultados de Google y lo que cambió con AI Overviews y AI Mode.
 
 ## Repositorios relacionados
 

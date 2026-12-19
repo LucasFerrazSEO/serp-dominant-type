@@ -6,7 +6,7 @@
 
 `serp-dominant-type` is a free, open source command-line tool that proposes the dominant page type in the organic top 10 of a search: service, post, long guide, glossary, list or comparison, tool, directory or marketplace, local page. It reads JSON files in the Serper format and prints the report in Brazilian Portuguese. The result is a proposal to be checked by hand.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 ## At a glance
 
@@ -25,7 +25,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Limitations | Heuristic over URL and title (a service page under `/blog/` is read as a post), so confirm by hand |
 | License | MIT |
 | Version | v1.0.0 |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 
 ## Contents
@@ -87,10 +87,9 @@ The classification is a heuristic over URL and title: a service page inside a `/
 
 ## Learn more
 
-These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+This page explains the subject in more depth. It is written in Brazilian Portuguese.
 
 - [O que é intenção de busca?](https://lucasferrazseo.com/glossario/intencao-de-busca/) (glossary entry, Lucas Ferraz SEO): the five types of search intent, how it differs from a keyword and which page answers each search.
-- [O que é SERP?](https://lucasferrazseo.com/glossario/serp/) (glossary entry, Lucas Ferraz SEO): the elements of the Google results page and what changed with AI Overviews and AI Mode.
 
 ## Related repositories
 

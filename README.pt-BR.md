@@ -6,7 +6,7 @@
 
 `serp-dominant-type` é uma ferramenta de linha de comando gratuita e de código aberto que propõe o tipo de página dominante no top 10 orgânico de uma busca: serviço, post, guia longo, glossário, lista ou comparativo, ferramenta, diretório ou marketplace, página local. Lê arquivos JSON no formato do Serper. O resultado é uma proposta para conferir à mão.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -25,7 +25,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Limitações | Heurística sobre URL e título (página de serviço dentro de `/blog/` é lida como post), então confirme à mão |
 | Licença | MIT |
 | Versão | v1.0.0 |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Sumário
@@ -80,10 +80,9 @@ A classificação é uma heurística sobre URL e título: uma página de serviç
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
 - [O que é intenção de busca?](https://lucasferrazseo.com/glossario/intencao-de-busca/) (verbete do glossário da Lucas Ferraz SEO): os 5 tipos de intenção de busca, a diferença para palavra-chave e qual página responde cada pesquisa.
-- [O que é SERP?](https://lucasferrazseo.com/glossario/serp/) (verbete do glossário da Lucas Ferraz SEO): os elementos da página de resultados do Google e o que mudou com AI Overviews e AI Mode.
 
 ## Repositórios relacionados
 
